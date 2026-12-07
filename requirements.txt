@@ -1,0 +1,4 @@
+pyspark==4.0.1
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==20.0.0
+numpy==1.26.4

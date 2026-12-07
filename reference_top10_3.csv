@@ -1,0 +1,11 @@
+﻿skills,count,salary_n,median30,median10
+"[""android"", ""android sdk"", ""kotlin""]",388,93,170000.0,170000.0
+"[""android"", ""java"", ""kotlin""]",358,105,180000.0,180000.0
+"[""android sdk"", ""java"", ""kotlin""]",286,63,150000.0,150000.0
+"[""android"", ""android sdk"", ""java""]",250,65,180000.0,180000.0
+"[""android"", ""git"", ""kotlin""]",229,69,150000.0,150000.0
+"[""android sdk"", ""git"", ""kotlin""]",183,44,197500.0,197500.0
+"[""android"", ""android sdk"", ""git""]",177,43,180000.0,180000.0
+"[""git"", ""java"", ""kotlin""]",165,61,160000.0,160000.0
+"[""android"", ""flutter"", ""ios""]",159,80,135000.0,135000.0
+"[""android"", ""kotlin"", ""mvvm""]",159,40,150000.0,150000.0

@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+it_vacancies_2024.csv
+runs/

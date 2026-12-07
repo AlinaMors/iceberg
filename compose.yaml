@@ -1,0 +1,9 @@
+services:
+  lab:
+    build: .
+    volumes:
+      - .:/project
+    working_dir: /project
+    environment:
+      SPARK_LOCAL_IP: 127.0.0.1
+    command: ["python", "run.py", "--csv", "it_vacancies_2024.csv"]
