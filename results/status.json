@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "source": "/project/it_vacancies_2024.csv",
+  "run_directory": "/project/runs/20261207-223227-174401",
+  "rub_only": false,
+  "skip_ml": false,
+  "archive": "/project/runs/20261207-223227-174401/iceberg_tables.zip",
+  "full_variant": true,
+  "rows": 229388,
+  "selected": 3713
+}

@@ -1,0 +1,13 @@
+{
+  "selected": 3713,
+  "missing_required": 0,
+  "invalid_publication_date": 0,
+  "invalid_skills": 0,
+  "invalid_salary_bounds": 0,
+  "salary_outside_range": 3,
+  "salary_missing_currency_or_gross": 0,
+  "salary_hw3_n": 973,
+  "salary_net_n": 1336,
+  "with_skills": 2743,
+  "duplicate_ids": 0
+}

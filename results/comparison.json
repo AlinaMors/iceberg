@@ -1,0 +1,32 @@
+[
+  {
+    "k": 1,
+    "unique": 1007,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 35,
+    "median10": 89,
+    "newly_visible": 54
+  },
+  {
+    "k": 2,
+    "unique": 11950,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 78,
+    "median10": 358,
+    "newly_visible": 280
+  },
+  {
+    "k": 3,
+    "unique": 59871,
+    "hw3_errors": 0,
+    "error_examples": [],
+    "invariant_errors": 0,
+    "median30": 49,
+    "median10": 429,
+    "newly_visible": 380
+  }
+]

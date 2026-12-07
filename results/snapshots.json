@@ -1,0 +1,25 @@
+{
+  "tag": "hw3",
+  "old_snapshot_id": 2682452742073512076,
+  "current_snapshot_id": 4997111461126331647,
+  "history": [
+    {
+      "snapshot_id": 2682452742073512076,
+      "parent_id": null,
+      "timestamp": "2026-12-07T22:33:34.599000+00:00",
+      "operation": "Operation.APPEND"
+    },
+    {
+      "snapshot_id": 7937049379872890739,
+      "parent_id": 2682452742073512076,
+      "timestamp": "2026-12-07T22:33:36.450000+00:00",
+      "operation": "Operation.DELETE"
+    },
+    {
+      "snapshot_id": 4997111461126331647,
+      "parent_id": 7937049379872890739,
+      "timestamp": "2026-12-07T22:33:36.499000+00:00",
+      "operation": "Operation.APPEND"
+    }
+  ]
+}
