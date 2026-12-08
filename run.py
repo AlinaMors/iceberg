@@ -220,7 +220,7 @@ def main():
         print('Bronze: CSV -> Iceberg')
         bronze, total = bronze_load(catalog, source)
         export_scan(bronze, stage/'bronze')
-        spark = SparkSession.builder.master(f'local[{args.threads}]').appName('HW5 Mobile Iceberg').config('spark.sql.shuffle.partitions','12').config('spark.sql.session.timeZone','UTC').config('spark.ui.enabled','false').getOrCreate()
+        spark = SparkSession.builder.master(f'local[{args.threads}]').appName('HW6 Mobile Iceberg').config('spark.sql.shuffle.partitions','12').config('spark.sql.session.timeZone','UTC').config('spark.ui.enabled','false').getOrCreate()
         spark.sparkContext.setLogLevel('WARN')
         raw = spark.read.parquet(str(stage/'bronze'))
         actual = raw.count(); assert actual==total
@@ -248,14 +248,12 @@ def main():
         new_arrow = to_arrow(version(agg,10),stage/'gold10')
         gold.overwrite(new_arrow)
         gold = catalog.load_table('gold.skill_stacks')
-        comparison = verify_gold(gold,out)
+        verify_gold(gold,out)
         agg.unpersist()
         if not args.skip_ml:
             print('Spark ML: обучение и проверка по месяцам')
             from ml_bonus import train_model
             train_model(raw,out)
-        from report import make_report
-        make_report(out,quality,comparison,total,args)
         spark.stop(); spark=None
         shutil.rmtree(stage)
         if not args.no_archive:
